@@ -187,6 +187,20 @@
                 </button>
               </div>
               <div
+                id="gkeep_preview_content"
+                class="carousel_preview_content hidden"
+              >
+                <h2>G-Keep</h2>
+                <p>
+                  pressure-volume tables for truck fuel tanks in WebGL<br />
+                  (between 2016 and 2018)
+                </p>
+                <br />
+                <button type="button" class="custom_button">
+                  More details
+                </button>
+              </div>
+              <div
                 id="radiosity_preview_content"
                 class="carousel_preview_content hidden"
               >
@@ -270,6 +284,15 @@
               class="carousel_item"
               style="
                 background-image: url(/assets/img/carousel/projects/popup_builder.png);
+              "
+            ></button>
+            <button
+              type="button"
+              id="gkeep_item"
+              title="G-Keep"
+              class="carousel_item"
+              style="
+                background-image: url(/assets/img/carousel/projects/gkeep.png);
               "
             ></button>
             <button
@@ -747,6 +770,25 @@
           <br />
           <br />
           Popup House has since closed down.
+        </div>
+      </div>
+      <div id="gkeep_step" class="root_step hidden">
+        <div class="step_content">
+          A project carried out at
+          <a href="https://www.wanadev.com/">Wanadev</a> for G-Keep, a startup
+          that monitors the fuel in truck tanks to detect theft.
+          <br />
+          <br />
+          Its sensor, screwed onto the tank, measures a pressure. Turning it
+          into litres takes an equivalence table specific to each tank model. As
+          the only developer on the project, I built in
+          <a href="https://www.babylonjs.com/">Babylon.js</a> the tool that
+          computes these tables from the 3D model of the tank.
+          <br />
+          <br />
+          For each liquid height, the tool cuts the volume of fuel out of the
+          model with CSG (Boolean operations on meshes), then derives its weight
+          and pressure from the physical properties of the fuel.
         </div>
       </div>
       <div id="radiosity_step" class="root_step hidden">

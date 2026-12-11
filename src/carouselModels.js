@@ -39,6 +39,36 @@ const house = () => {
   return group;
 };
 
+/** truck fuel tank: a lying cylinder with its filler cap and the pressure sensor underneath */
+const fuelTank = () => {
+  const group = new Group();
+  addMesh(
+    group,
+    new CylinderGeometry(0.35, 0.35, 1.1, 24),
+    "silver"
+  ).rotation.z = Math.PI / 2;
+  for (const x of [-0.56, 0.56]) {
+    addMesh(group, new TorusGeometry(0.35, 0.03, 8, 24), "dimgray", [
+      x,
+      0,
+      0,
+    ]).rotation.y = Math.PI / 2;
+  }
+  addMesh(
+    group,
+    new CylinderGeometry(0.09, 0.09, 0.1, 16),
+    "dimgray",
+    [0.3, 0.38, 0]
+  );
+  addMesh(
+    group,
+    new CylinderGeometry(0.06, 0.06, 0.12, 16),
+    "orange",
+    [-0.2, -0.38, 0]
+  );
+  return group;
+};
+
 /** spine: a slightly curved stack of vertebrae */
 const spine = () => {
   const group = new Group();
@@ -396,6 +426,7 @@ const timeline = () => {
 /** model factory of each carousel item */
 export const carouselModels = {
   popup_builder: house,
+  gkeep: fuelTank,
   smaio_i_plan: spine,
   open_source_contributions: globe,
   ud_imuv: city,

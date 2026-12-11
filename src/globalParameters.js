@@ -182,6 +182,7 @@ projectsPlatform.itemIds = [
   "open_source_contributions",
   "smaio_i_plan",
   "popup_builder",
+  "gkeep",
   "radiosity",
 ];
 aboutPlatform.itemIds = [
@@ -367,6 +368,7 @@ const detailStepIds = [
   "open_source_contributions",
   "smaio_i_plan",
   "popup_builder",
+  "gkeep",
   "radiosity",
   "timeline",
   "zoetrope",

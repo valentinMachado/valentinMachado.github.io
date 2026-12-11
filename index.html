@@ -187,6 +187,20 @@
                 </button>
               </div>
               <div
+                id="gkeep_preview_content"
+                class="carousel_preview_content hidden"
+              >
+                <h2>G-Keep</h2>
+                <p>
+                  tables pression-volume de réservoirs de camion en WebGL<br />
+                  (entre 2016 et 2018)
+                </p>
+                <br />
+                <button type="button" class="custom_button">
+                  Plus d'informations
+                </button>
+              </div>
+              <div
                 id="radiosity_preview_content"
                 class="carousel_preview_content hidden"
               >
@@ -270,6 +284,15 @@
               class="carousel_item"
               style="
                 background-image: url(/assets/img/carousel/projects/popup_builder.png);
+              "
+            ></button>
+            <button
+              type="button"
+              id="gkeep_item"
+              title="G-Keep"
+              class="carousel_item"
+              style="
+                background-image: url(/assets/img/carousel/projects/gkeep.png);
               "
             ></button>
             <button
@@ -751,6 +774,27 @@
           <br />
           <br />
           Popup House a fermé depuis.
+        </div>
+      </div>
+      <div id="gkeep_step" class="root_step hidden">
+        <div class="step_content">
+          Projet réalisé chez
+          <a href="https://www.wanadev.com/">Wanadev</a> pour G-Keep, une
+          startup qui surveille le carburant des réservoirs de camions pour
+          repérer les vols.
+          <br />
+          <br />
+          Son capteur, vissé sur le réservoir, mesure une pression. Pour la
+          traduire en litres, il faut une table d'équivalence propre à chaque
+          modèle de réservoir. Seul développeur du projet, j'ai réalisé en
+          <a href="https://www.babylonjs.com/">Babylon.js</a> l'outil qui
+          calcule ces tables à partir du modèle 3D du réservoir.
+          <br />
+          <br />
+          Pour chaque hauteur de liquide, l'outil découpe le volume de carburant
+          dans le modèle par CSG (opérations booléennes sur les maillages), puis
+          en déduit le poids et la pression grâce aux propriétés physiques du
+          carburant.
         </div>
       </div>
       <div id="radiosity_step" class="root_step hidden">
